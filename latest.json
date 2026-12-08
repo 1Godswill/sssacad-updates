@@ -1,0 +1,5 @@
+{
+  "version": "3.23.0",
+  "apk": "https://github.com/1Godswill/sssacad-updates/releases/download/v3.23.0/ststephens-school.apk",
+  "notes": "A small pill now tells you whether this device's information is synced: ✓ Device Synced (green), ↻ Syncing… (blue), Offline (orange, no connection — changes are kept on the phone and sent later), ! Sync Error (red, the server answered with a problem or took too long).\nIt sits in the header (tap it to see the details and sync again) and on the new dark About card in Admin, which also shows when the last successful sync happened. Hidden until a Sync URL has been entered.\nA sync that never gets an answer now gives up after 25 seconds instead of staying on \"Syncing…\" forever.\nA failed sync caused by no internet is now reported as Offline; only real server problems or time-outs are Sync Error."
+}
