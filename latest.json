@@ -1,5 +1,5 @@
 {
-  "version": "3.26.0",
-  "apk": "https://github.com/1Godswill/sssacad-updates/releases/download/v3.26.0/ststephens-school.apk",
-  "notes": "Tapping a score box (Test 1, Test 2, Exam) or a Register week box now opens an on-screen number keypad instead of the phone's keyboard: digits 0-9, delete, a down arrow (next pupil, same column), a right arrow (next box; at the end of a row it continues with the next pupil) and Hide.\nScores and attendance are saved the same way as before, so every limit still applies."
+  "version": "3.26.1",
+  "apk": "https://github.com/1Godswill/sssacad-updates/releases/download/v3.26.1/ststephens-school.apk",
+  "notes": "On touch screens the Score Entry and Register boxes are now read-only, so the phone's own keyboard can no longer open on top of the app's number keypad. Computers keep normal typing."
 }
