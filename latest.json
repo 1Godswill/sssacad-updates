@@ -1,5 +1,5 @@
 {
-  "version": "3.26.2",
-  "apk": "https://github.com/1Godswill/sssacad-updates/releases/download/v3.26.2/ststephens-school.apk",
-  "notes": "The phone's Back button now steps back inside the app instead of closing it: it hides the keypad, closes pop-ups and previews, leaves Admin sections, and returns from an opened section to the home screen.\nOn the home screen (or the class list) the first Back press shows \"Press back again to exit\"; the app only closes if Back is pressed again within 2 seconds."
+  "version": "3.29.0",
+  "apk": "https://github.com/1Godswill/sssacad-updates/releases/download/v3.29.0/ststephens-school.apk",
+  "notes": "Score Entry > Arrange subjects (new): tap the button, then hold and drag the dots beside a subject to move it up or down, so the list matches your report booklet. Tap \"Done arranging\" when finished.\nThe order is saved as soon as you drop a subject, and it is the order used in the Score Entry subject list, report sheets, broadsheets, the class report and Excel exports.\nOnly the order changes: no subject is added or removed, and no scores, positions or averages are affected. The order syncs to your other devices like any other change."
 }
